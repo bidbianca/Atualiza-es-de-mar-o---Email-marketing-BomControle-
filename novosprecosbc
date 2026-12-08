@@ -35,8 +35,8 @@ a{text-decoration:none;} a[x-apple-data-detectors]{color:inherit!important;text-
 <div style="display:none!important;font-size:1px;line-height:1px;max-height:0;max-width:0;opacity:0;overflow:hidden;mso-hide:all;">Core e Gestão com condições no 1º ano. Conheça também o Suíte ERP com usuários ilimitados.</div>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#FFFFFF" style="width:100%;background-color:#FFFFFF;"><tr><td class="outer" align="center" style="padding:24px 12px;">
 <!--[if mso]><table role="presentation" width="600" align="center" cellpadding="0" cellspacing="0" border="0"><tr><td><![endif]-->
-<table role="presentation" class="container" width="600" align="center" cellpadding="0" cellspacing="0" border="0" bgcolor="#ffffff" style="width:100%;max-width:600px;background-color:#ffffff;text-align:left;">
-<tr><td height="4" bgcolor="#FEE600" style="height:4px;background-color:#FEE600;font-size:0;line-height:0;">&nbsp;</td></tr>
+<table role="presentation" class="container" width="600" align="center" cellpadding="0" cellspacing="0" border="0" bgcolor="#ffffff" style="width:100%;max-width:600px;background-color:#ffffff;text-align:left;border:1px solid #DEDEDB;border-radius:12px;border-collapse:separate;border-spacing:0;overflow:hidden;">
+<tr><td height="4" bgcolor="#FEE600" style="height:4px;background-color:#FEE600;font-size:0;line-height:0;border-radius:11px 11px 0 0;">&nbsp;</td></tr>
 <tr><td class="pad" bgcolor="#ffffff" style="padding:24px 40px 6px;background-color:#ffffff;">
 <a href="https://bomcontrole.com.br/" target="_blank"><img class="brand-logo" src="https://lh3.googleusercontent.com/d/1VUSSr1H6aNRYnvwdZrWfxZWIQ6WfEaox" width="220" alt="BomControle" style="width:220px;max-width:100%;height:auto;border:0;font-size:22px;color:#303030;"></a>
 </td></tr>
@@ -99,7 +99,7 @@ a{text-decoration:none;} a[x-apple-data-detectors]{color:inherit!important;text-
 </td></tr>
           <!-- RODAPÉ -->
           <tr>
-            <td style="padding:20px 24px;border-top:1px solid #e5e7eb;background-color:#fcfcfd;">
+            <td style="padding:20px 24px;border-top:1px solid #e5e7eb;background-color:#fcfcfd;border-radius:0 0 11px 11px;">
               <table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0">
                 <tr>
                   <td align="center" style="padding-bottom:10px;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:21px;color:#64748b;">O sistema ERP que conecta todas as áreas da sua empresa de ponta a ponta.</td>
