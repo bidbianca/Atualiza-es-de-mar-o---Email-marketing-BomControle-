@@ -56,7 +56,7 @@ a[x-apple-data-detectors]{
   .bc-email-headline{font-size:25px!important;line-height:33px!important}
   .bc-email-feature{padding:20px!important}
   .bc-email-cta{font-size:14px!important;padding:14px 16px!important}
-  .bc-email-logo{width:200px!important;height:auto!important}
+  .bc-email-logo{width:160px!important;height:auto!important}
 }
 @media only screen and (max-width:360px){
   .bc-email-pad{padding-left:18px!important;padding-right:18px!important}
@@ -88,17 +88,17 @@ body,table,td,p,h1,h2,h3,a{
 <tr><td>
 <![endif]-->
 
-<table role="presentation" class="bc-email-container" width="600" align="center" border="0" cellpadding="0" cellspacing="0" bgcolor="#FFFFFF" style="width:100%;max-width:600px;background-color:#FFFFFF;text-align:left;">
+<table role="presentation" class="bc-email-container" width="600" align="center" border="0" cellpadding="0" cellspacing="0" bgcolor="#FFFFFF" style="width:100%;max-width:600px;background-color:#ffffff;text-align:left;border:1px solid #DEDEDB;border-radius:12px;border-collapse:separate;border-spacing:0;overflow:hidden;">
 
   <tr>
-    <td height="4" bgcolor="#FEE600" style="height:4px;background-color:#FEE600;font-size:0;line-height:0;">&nbsp;</td>
+    <td height="4" bgcolor="#FEE600" style="height:4px;background-color:#FEE600;font-size:0;line-height:0;border-radius:11px 11px 0 0;">&nbsp;</td>
   </tr>
 
-  <!-- LOGO -->
+  <!-- LOGO REDUZIDA -->
   <tr>
     <td class="bc-email-pad" style="padding:26px 40px 6px;">
       <a href="https://bomcontrole.com.br/" target="_blank" rel="noopener noreferrer">
-        <img class="bc-email-logo" src="https://lh3.googleusercontent.com/d/1VUSSr1H6aNRYnvwdZrWfxZWIQ6WfEaox" width="220" alt="BomControle" style="width:220px;max-width:100%;height:auto;border:0;font-family:Rustica,Arial,Helvetica,sans-serif;font-size:22px;color:#000000;">
+        <img class="bc-email-logo" src="https://lh3.googleusercontent.com/d/1VUSSr1H6aNRYnvwdZrWfxZWIQ6WfEaox" width="180" alt="BomControle" style="width:180px;max-width:100%;height:auto;border:0;font-family:Rustica,Arial,Helvetica,sans-serif;font-size:22px;color:#000000;">
       </a>
     </td>
   </tr>
@@ -366,7 +366,7 @@ body,table,td,p,h1,h2,h3,a{
 
   <!-- RODAPÉ -->
   <tr>
-    <td style="padding:20px 24px;border-top:1px solid #e5e7eb;background-color:#fcfcfd;">
+    <td style="padding:20px 24px;border-top:1px solid #e5e7eb;background-color:#fcfcfd;border-radius:0 0 11px 11px;">
       <table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0">
 
         <tr>
