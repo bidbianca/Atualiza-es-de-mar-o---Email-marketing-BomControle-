@@ -11,7 +11,7 @@
   <title>Reforma Tributária: impactos no BomControle a partir de 01/01/2027</title>
 
   <!--[if !mso]><!-->
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
   <!--<![endif]-->
 
   <style>
@@ -116,7 +116,7 @@
             <td>
         <![endif]-->
 
-        <table role="presentation" class="email" width="600" border="0" cellpadding="0" cellspacing="0" bgcolor="#FFFFFF" style="width:100%;max-width:600px;background:#FFFFFF;">
+        <table role="presentation" class="email" width="600" border="0" cellpadding="0" cellspacing="0" bgcolor="#FFFFFF" style="width:100%;max-width:600px;background:#FFFFFF;border:1px solid #FFE600;">
 
           <tr>
             <td class="pad" align="center" style="padding:38px 44px 42px;">
@@ -134,7 +134,7 @@
 
           <tr>
             <td class="pad" style="padding:0 44px;">
-              <p style="margin:0 0 18px;font-family:'Poppins',Arial,Helvetica,sans-serif;font-size:11px;line-height:18px;font-weight:500;letter-spacing:1.3px;text-transform:uppercase;color:#252525;text-align:center;">
+              <p style="margin:0 0 18px;font-family:'Poppins',Arial,Helvetica,sans-serif;font-size:11px;line-height:18px;font-weight:700;letter-spacing:1.3px;text-transform:uppercase;color:#252525;text-align:center;">
                 Importante
               </p>
 
@@ -164,8 +164,8 @@
 
           <tr>
             <td class="pad" style="padding:0 44px;">
-              <p style="margin:0;font-family:'Poppins',Arial,Helvetica,sans-serif;font-size:15px;line-height:24px;font-weight:400;color:#202020;text-align:center;">
-                A partir de <strong style="font-weight:500;">01/01/2027</strong>
+              <p style="margin:0;font-family:'Poppins',Arial,Helvetica,sans-serif;font-size:15px;line-height:24px;font-weight:700;color:#202020;text-align:center;">
+                A partir de <strong style="font-weight:700;">01/01/2027</strong>
               </p>
             </td>
           </tr>
@@ -176,11 +176,11 @@
 
           <tr>
             <td class="pad" style="padding:0 44px;">
-              <p style="margin:0 0 18px;font-family:'Poppins',Arial,Helvetica,sans-serif;font-size:15px;line-height:27px;font-weight:400;color:#202020;">
+              <p style="margin:0 0 18px;font-family:'Poppins',Arial,Helvetica,sans-serif;font-size:15px;line-height:27px;font-weight:400;color:#202020;text-align:justify;">
                 A partir de <strong>1º de janeiro de 2027</strong>, está prevista uma nova etapa da Reforma Tributária. A <strong>CBS substitui o PIS e a Cofins</strong>, e o <strong>IBS</strong> segue seu cronograma de transição. Nas operações sujeitas às novas regras, o BomControle deixará de calcular PIS e Cofins, inclusive as respectivas retenções quando deixarem de ser aplicáveis.
               </p>
 
-              <p style="margin:0 0 18px;font-family:'Poppins',Arial,Helvetica,sans-serif;font-size:15px;line-height:27px;font-weight:400;color:#202020;">
+              <p style="margin:0 0 18px;font-family:'Poppins',Arial,Helvetica,sans-serif;font-size:15px;line-height:27px;font-weight:400;color:#202020;text-align:justify;">
                 No BomControle, o valor que você cobra hoje do seu cliente <strong>não será aumentado automaticamente</strong>, pois entendemos que essa é uma decisão particular da <strong>sua empresa.</strong> Quando IBS e CBS tiverem de compor o total da nota, o sistema ajustará o valor do produto ou serviço na nota fiscal e destacará os tributos separadamente. A soma continuará igual ao preço informado, <strong>antes de eventuais retenções</strong>. Se houver retenções, o valor líquido a receber poderá mudar, mesmo que o preço combinado permaneça igual.
               </p>
             </td>
@@ -195,11 +195,11 @@
               <table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0">
                 <tr>
                   <td style="padding:2px 0 0 20px;border-left:3px solid #FFE600;">
-                    <h2 style="margin:0 0 12px;font-family:'Poppins',Arial,Helvetica,sans-serif;font-size:16px;line-height:25px;font-weight:500;color:#111111;">
+                    <h2 style="margin:0 0 12px;font-family:'Poppins',Arial,Helvetica,sans-serif;font-size:19px;line-height:28px;font-weight:700;color:#111111;">
                       Na prática: como fica uma venda de R$ 100,00?
                     </h2>
 
-                    <p style="margin:0 0 18px;font-family:'Poppins',Arial,Helvetica,sans-serif;font-size:15px;line-height:27px;font-weight:400;color:#202020;">
+                    <p style="margin:0 0 18px;font-family:'Poppins',Arial,Helvetica,sans-serif;font-size:15px;line-height:27px;font-weight:400;color:#202020;text-align:justify;">
                       Em uma venda de <strong>R$100,00</strong>, sem retenções, a nota pode mostrar <strong>R$92,00</strong> pelo produto ou serviço e <strong>R$8,00</strong> de IBS e CBS. O total continua sendo <strong>R$100,00</strong> (tanto na movimentação, quanto na cobrança e nota fiscal).
                     </p>
                   </td>
@@ -218,7 +218,7 @@
                 Quer repassar parte ou todo o impacto dos tributos ao seu cliente?
               </h2>
 
-              <p style="margin:0 0 18px;font-family:'Poppins',Arial,Helvetica,sans-serif;font-size:15px;line-height:27px;font-weight:400;color:#202020;">
+              <p style="margin:0 0 18px;font-family:'Poppins',Arial,Helvetica,sans-serif;font-size:15px;line-height:27px;font-weight:400;color:#202020;text-align:justify;">
                 Manter o preço é o comportamento padrão do sistema, não uma obrigação. Se quiser fazer o repasse, você pode <strong>reajustar os contratos vigentes</strong>, respeitando as condições combinadas com seus clientes, e <strong>atualizar as tabelas de preço para vendas futuras</strong>. O BomControle usará o novo preço informado para compor o total da nota, sem somar IBS e CBS novamente por cima desse valor.
               </p>
             </td>
@@ -234,11 +234,11 @@
                 Como ocorrerá o faturamento no novo formato?
               </h2>
 
-              <p style="margin:0 0 18px;font-family:'Poppins',Arial,Helvetica,sans-serif;font-size:15px;line-height:27px;font-weight:400;color:#202020;">
+              <p style="margin:0 0 18px;font-family:'Poppins',Arial,Helvetica,sans-serif;font-size:15px;line-height:27px;font-weight:400;color:#202020;text-align:justify;">
                 Visando uma melhor experiência mediante a tantas mudanças impostas nessa virada, e com o objetivo de possibilitar a conferência das notas no novo formato, o BomControle irá <strong>desabilitar o faturamento automático temporariamente</strong> para empresas de <strong>Lucro Real</strong>, <strong>Lucro Presumido</strong> e <strong>Simples Nacional com apuração de IBS/CBS pelo Regime Regular.</strong>
               </p>
 
-              <p style="margin:0 0 18px;font-family:'Poppins',Arial,Helvetica,sans-serif;font-size:15px;line-height:27px;font-weight:400;color:#202020;">
+              <p style="margin:0 0 18px;font-family:'Poppins',Arial,Helvetica,sans-serif;font-size:15px;line-height:27px;font-weight:400;color:#202020;text-align:justify;">
                 Será disponibilizado no cadastro de <strong>Minhas Empresas</strong> uma opção para definir se deseja realizar o <strong>faturamento automático</strong>, que poderá ser habilitada novamente a qualquer momento. Porém, sugerimos fortemente que só volte a utilizar o faturamento automático <strong>após validar as emissões</strong> já com as mudanças da Reforma Tributária, principalmente com sua <strong>contabilidade</strong>.
               </p>
             </td>
@@ -254,7 +254,7 @@
                 Impactos para empresas do Simples Nacional com apuração no DAS
               </h2>
 
-              <p style="margin:0 0 18px;font-family:'Poppins',Arial,Helvetica,sans-serif;font-size:15px;line-height:27px;font-weight:400;color:#202020;">
+              <p style="margin:0 0 18px;font-family:'Poppins',Arial,Helvetica,sans-serif;font-size:15px;line-height:27px;font-weight:400;color:#202020;text-align:justify;">
                 Para as empresas do <strong>Simples Nacional</strong> que farão a apuração de <strong>IBS e CBS no DAS</strong>, o impacto é muito menor: o preço ainda não é afetado com os novos impostos, mas eles devem obrigatoriamente ser informados. Apesar do Portal Nacional de NFS-e definir automaticamente as informações, sugerimos que <strong>configure suas alíquotas corretamente</strong> em Financeiro &gt; Cadastros &gt; Tipo de Serviço. As alíquotas para Simples Nacional podem variar pela faixa de faturamento da empresa, portanto é importante que sua <strong>contabilidade te informe a alíquota correta.</strong>
               </p>
             </td>
@@ -266,10 +266,6 @@
 
           <tr>
             <td class="footer" align="center" bgcolor="#FFFFFF" style="padding:38px 44px 28px;border-top:1px solid #FFE600;font-family:'Poppins',Arial,Helvetica,sans-serif;background-color:#FFFFFF;">
-
-              <p style="margin:0 0 9px;font-size:17px;line-height:26px;font-weight:600;color:#171717;">
-                Bom é estar no controle.
-              </p>
 
               <p style="margin:0 0 16px;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:21px;color:#333333;">
                 O sistema ERP que conecta todas as áreas da sua empresa de ponta a ponta.
@@ -318,7 +314,7 @@
                     <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="border-collapse:separate;">
                       <tr>
                         <td align="center" bgcolor="#FFFFFF" style="border:1px solid #FFFFFF;border-radius:30px;">
-                          <a href="https://x.com/BomControleERP" target="_blank" style="display:block;padding:9px;">
+                          <a href="https://x.com/bom_controle" target="_blank" style="display:block;padding:9px;">
                             <img src="https://img.icons8.com/ios-filled/50/475569/twitterx--v1.png" width="14" height="14" alt="X" style="width:14px;height:14px;">
                           </a>
                         </td>
@@ -340,6 +336,7 @@
 
                 </tr>
               </table>
+
             </td>
           </tr>
 
