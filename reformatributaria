@@ -230,8 +230,8 @@
         </tr>
 
         <tr>
-          <td height="50"
-            style="height:50px;line-height:50px;font-size:0;">&nbsp;</td>
+          <td height="110"
+            style="height:110px;line-height:110px;font-size:0;">&nbsp;</td>
         </tr>
 
         <!-- FATURAMENTO -->
@@ -310,8 +310,9 @@
 
               Caso não queira mais receber nossos informativos,
               <a href="*||UNSUBSCRIBE_LINK||*" target="_blank"
-                style="color:inherit;text-decoration:underline;">
-                cancele sua inscrição.
+   style="color:#FEE600 !important;text-decoration:underline;">
+  cancele sua inscrição.
+</a>
               </a>
             </p>
 
