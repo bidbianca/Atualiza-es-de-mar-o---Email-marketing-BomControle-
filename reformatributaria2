@@ -1,0 +1,528 @@
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+  @media only screen and (max-width:620px) {
+    .bc-email {
+      width:100% !important;
+    }
+
+    .bc-outer {
+      padding:0 !important;
+    }
+
+    .bc-pad,
+    .bc-footer {
+      padding-left:24px !important;
+      padding-right:24px !important;
+    }
+
+    .bc-title {
+      font-size:28px !important;
+      line-height:38px !important;
+    }
+
+    .bc-desktop-br {
+      display:none !important;
+    }
+  }
+
+  @media only screen and (max-width:360px) {
+    .bc-pad,
+    .bc-footer {
+      padding-left:20px !important;
+      padding-right:20px !important;
+    }
+
+    .bc-title {
+      font-size:25px !important;
+      line-height:35px !important;
+    }
+  }
+</style>
+
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0"
+  border="0" bgcolor="#FFFFFF"
+  style="width:100%;background-color:#FFFFFF;border-collapse:collapse;
+  mso-table-lspace:0pt;mso-table-rspace:0pt;">
+  <tr>
+    <td class="bc-outer" align="center" style="padding:0 12px;">
+
+      <!--[if mso]>
+      <table role="presentation" width="600" align="center"
+        cellpadding="0" cellspacing="0" border="0">
+        <tr>
+          <td>
+      <![endif]-->
+
+      <table role="presentation" class="bc-email" align="center"
+        width="600" cellpadding="0" cellspacing="0" border="0"
+        bgcolor="#FFFFFF"
+        style="width:100%;max-width:600px;background-color:#FFFFFF;
+        border:1px solid #FFE600;border-collapse:collapse;
+        font-family:'Poppins',Arial,Helvetica,sans-serif;
+        mso-table-lspace:0pt;mso-table-rspace:0pt;">
+
+        <!-- LOGO -->
+        <tr>
+          <td class="bc-pad" align="center"
+            style="padding:38px 44px 42px;text-align:center;">
+            <a href="https://bomcontrole.com.br/" target="_blank"
+              style="text-decoration:none;">
+              <img
+                src="https://framerusercontent.com/images/SSE2iExLZUNLek24IKAekgsKR8.png?width=840&amp;height=104"
+                width="200"
+                height="25"
+                alt="BomControle"
+                border="0"
+                style="display:block;width:200px;max-width:100%;
+                height:auto;margin:0 auto;border:0;outline:none;">
+            </a>
+          </td>
+        </tr>
+
+        <!-- ABERTURA -->
+        <tr>
+          <td class="bc-pad" align="center"
+            style="padding:0 44px;text-align:center;">
+
+            <p style="margin:0 0 18px;
+              font-family:'Poppins',Arial,Helvetica,sans-serif;
+              font-size:11px;line-height:18px;font-weight:700;
+              letter-spacing:1.3px;text-transform:uppercase;
+              color:#252525;text-align:center;">
+              Importante
+            </p>
+
+            <h1 class="bc-title" style="margin:0;
+              font-family:'Poppins',Arial,Helvetica,sans-serif;
+              font-size:33px;line-height:44px;font-weight:400;
+              letter-spacing:-0.7px;color:#111111;text-align:center;">
+              Impactos e mudanças da<br class="bc-desktop-br">
+              Reforma Tributária
+            </h1>
+
+          </td>
+        </tr>
+
+        <tr>
+          <td height="20"
+            style="height:20px;line-height:20px;font-size:0;">&nbsp;</td>
+        </tr>
+
+        <tr>
+          <td class="bc-pad" align="center"
+            style="padding:0 44px;text-align:center;">
+            <table role="presentation" align="center" width="118"
+              cellpadding="0" cellspacing="0" border="0"
+              style="width:118px;margin:0 auto;border-collapse:collapse;">
+              <tr>
+                <td height="4" bgcolor="#FFE600"
+                  style="height:4px;line-height:4px;font-size:0;
+                  background-color:#FFE600;">&nbsp;</td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <tr>
+          <td height="20"
+            style="height:20px;line-height:20px;font-size:0;">&nbsp;</td>
+        </tr>
+
+        <tr>
+          <td class="bc-pad" align="center"
+            style="padding:0 44px;text-align:center;">
+            <p style="margin:0;
+              font-family:'Poppins',Arial,Helvetica,sans-serif;
+              font-size:15px;line-height:24px;font-weight:700;
+              color:#202020;text-align:center;">
+              A partir de
+              <strong style="font-weight:700;">01/01/2027</strong>
+            </p>
+          </td>
+        </tr>
+
+        <tr>
+          <td height="42"
+            style="height:42px;line-height:42px;font-size:0;">&nbsp;</td>
+        </tr>
+
+        <!-- TEXTO DO ARTIGO -->
+        <tr>
+          <td class="bc-pad" style="padding:0 44px;text-align:left;">
+
+            <p style="margin:0 0 18px;
+              font-family:'Poppins',Arial,Helvetica,sans-serif;
+              font-size:15px;line-height:27px;font-weight:400;
+              color:#202020;text-align:justify;">
+              A partir de <strong style="font-weight:600;">1º de janeiro de 2027</strong>, está prevista uma nova etapa da Reforma Tributária. A <strong style="font-weight:600;">CBS substitui o PIS e a Cofins</strong>, e o <strong style="font-weight:600;">IBS</strong> segue seu cronograma de transição. Nas operações sujeitas às novas regras, o BomControle deixará de calcular PIS e Cofins, inclusive as respectivas retenções quando deixarem de ser aplicáveis.
+            </p>
+
+            <p style="margin:0 0 18px;
+              font-family:'Poppins',Arial,Helvetica,sans-serif;
+              font-size:15px;line-height:27px;font-weight:400;
+              color:#202020;text-align:justify;">
+              No BomControle, o valor que você cobra hoje do seu cliente <strong style="font-weight:600;">não será aumentado automaticamente</strong>, pois entendemos que essa é uma decisão particular da <strong style="font-weight:600;">sua empresa.</strong> Quando IBS e CBS tiverem de compor o total da nota, o sistema ajustará o valor do produto ou serviço na nota fiscal e destacará os tributos separadamente. A soma continuará igual ao preço informado, <strong style="font-weight:600;">antes de eventuais retenções</strong>. Se houver retenções, o valor líquido a receber poderá mudar, mesmo que o preço combinado permaneça igual.
+            </p>
+
+          </td>
+        </tr>
+
+        <tr>
+          <td height="8"
+            style="height:8px;line-height:8px;font-size:0;">&nbsp;</td>
+        </tr>
+
+        <!-- EXEMPLO -->
+        <tr>
+          <td class="bc-pad" style="padding:0 44px;text-align:left;">
+            <table role="presentation" width="100%" cellpadding="0"
+              cellspacing="0" border="0"
+              style="width:100%;border-collapse:collapse;">
+              <tr>
+                <td style="padding:2px 0 0 20px;
+                  border-left:3px solid #FFE600;text-align:left;">
+
+                  <h2 style="margin:0 0 12px;
+                    font-family:'Poppins',Arial,Helvetica,sans-serif;
+                    font-size:19px;line-height:28px;font-weight:700;
+                    color:#111111;text-align:left;">
+                    Na prática: como fica uma venda de R$ 100,00?
+                  </h2>
+
+                  <p style="margin:0 0 18px;
+                    font-family:'Poppins',Arial,Helvetica,sans-serif;
+                    font-size:15px;line-height:27px;font-weight:400;
+                    color:#202020;text-align:justify;">
+                    Em uma venda de <strong style="font-weight:600;">R$100,00</strong>, sem retenções, a nota pode mostrar <strong style="font-weight:600;">R$92,00</strong> pelo produto ou serviço e <strong style="font-weight:600;">R$8,00</strong> de IBS e CBS. O total continua sendo <strong style="font-weight:600;">R$100,00</strong> (tanto na movimentação, quanto na cobrança e nota fiscal).
+                  </p>
+
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <tr>
+          <td height="34"
+            style="height:34px;line-height:34px;font-size:0;">&nbsp;</td>
+        </tr>
+
+        <!-- REPASSE -->
+        <tr>
+          <td class="bc-pad" style="padding:0 44px;text-align:left;">
+
+            <h2 style="margin:0 0 18px;
+              font-family:'Poppins',Arial,Helvetica,sans-serif;
+              font-size:21px;line-height:31px;font-weight:500;
+              letter-spacing:-0.3px;color:#111111;text-align:left;">
+              Quer repassar parte ou todo o impacto dos tributos ao seu cliente?
+            </h2>
+
+            <p style="margin:0 0 18px;
+              font-family:'Poppins',Arial,Helvetica,sans-serif;
+              font-size:15px;line-height:27px;font-weight:400;
+              color:#202020;text-align:justify;">
+              Manter o preço é o comportamento padrão do sistema, não uma obrigação. Se quiser fazer o repasse, você pode <strong style="font-weight:600;">reajustar os contratos vigentes</strong>, respeitando as condições combinadas com seus clientes, e <strong style="font-weight:600;">atualizar as tabelas de preço para vendas futuras</strong>. O BomControle usará o novo preço informado para compor o total da nota, sem somar IBS e CBS novamente por cima desse valor.
+            </p>
+
+          </td>
+        </tr>
+
+        <tr>
+          <td height="26"
+            style="height:26px;line-height:26px;font-size:0;">&nbsp;</td>
+        </tr>
+
+        <!-- FATURAMENTO -->
+        <tr>
+          <td class="bc-pad" style="padding:0 44px;text-align:left;">
+
+            <h2 style="margin:0 0 18px;
+              font-family:'Poppins',Arial,Helvetica,sans-serif;
+              font-size:21px;line-height:31px;font-weight:500;
+              letter-spacing:-0.3px;color:#111111;text-align:left;">
+              Como ocorrerá o faturamento no novo formato?
+            </h2>
+
+            <p style="margin:0 0 18px;
+              font-family:'Poppins',Arial,Helvetica,sans-serif;
+              font-size:15px;line-height:27px;font-weight:400;
+              color:#202020;text-align:justify;">
+              Visando uma melhor experiência mediante a tantas mudanças impostas nessa virada, e com o objetivo de possibilitar a conferência das notas no novo formato, o BomControle irá <strong style="font-weight:600;">desabilitar o faturamento automático temporariamente</strong> para empresas de <strong style="font-weight:600;">Lucro Real</strong>, <strong style="font-weight:600;">Lucro Presumido</strong> e <strong style="font-weight:600;">Simples Nacional com apuração de IBS/CBS pelo Regime Regular.</strong>
+            </p>
+
+            <p style="margin:0 0 18px;
+              font-family:'Poppins',Arial,Helvetica,sans-serif;
+              font-size:15px;line-height:27px;font-weight:400;
+              color:#202020;text-align:justify;">
+              Será disponibilizado no cadastro de <strong style="font-weight:600;">Minhas Empresas</strong> uma opção para definir se deseja realizar o <strong style="font-weight:600;">faturamento automático</strong>, que poderá ser habilitada novamente a qualquer momento. Porém, sugerimos fortemente que só volte a utilizar o faturamento automático <strong style="font-weight:600;">após validar as emissões</strong> já com as mudanças da Reforma Tributária, principalmente com sua <strong style="font-weight:600;">contabilidade</strong>.
+            </p>
+
+          </td>
+        </tr>
+
+        <tr>
+          <td height="26"
+            style="height:26px;line-height:26px;font-size:0;">&nbsp;</td>
+        </tr>
+
+        <!-- SIMPLES NACIONAL -->
+        <tr>
+          <td class="bc-pad" style="padding:0 44px;text-align:left;">
+
+            <h2 style="margin:0 0 18px;
+              font-family:'Poppins',Arial,Helvetica,sans-serif;
+              font-size:21px;line-height:31px;font-weight:500;
+              letter-spacing:-0.3px;color:#111111;text-align:left;">
+              Impactos para empresas do Simples Nacional com apuração no DAS
+            </h2>
+
+            <p style="margin:0 0 18px;
+              font-family:'Poppins',Arial,Helvetica,sans-serif;
+              font-size:15px;line-height:27px;font-weight:400;
+              color:#202020;text-align:justify;">
+              Para as empresas do <strong style="font-weight:600;">Simples Nacional</strong> que farão a apuração de <strong style="font-weight:600;">IBS e CBS no DAS</strong>, o impacto é muito menor: o preço ainda não é afetado com os novos impostos, mas eles devem obrigatoriamente ser informados. Apesar do Portal Nacional de NFS-e definir automaticamente as informações, sugerimos que <strong style="font-weight:600;">configure suas alíquotas corretamente</strong> em Financeiro &gt; Cadastros &gt; Tipo de Serviço. As alíquotas para Simples Nacional podem variar pela faixa de faturamento da empresa, portanto é importante que sua <strong style="font-weight:600;">contabilidade te informe a alíquota correta.</strong>
+            </p>
+
+          </td>
+        </tr>
+
+        <tr>
+          <td height="30"
+            style="height:30px;line-height:30px;font-size:0;">&nbsp;</td>
+        </tr>
+
+        <!-- RODAPÉ PRETO -->
+        <tr>
+          <td class="bc-footer" align="center" bgcolor="#000000"
+            style="padding:32px 24px;background-color:#000000;
+            text-align:center;">
+
+            <table role="presentation" width="100%" cellpadding="0"
+              cellspacing="0" border="0"
+              style="width:100%;border-collapse:collapse;">
+
+              <!-- LOGO CENTRALIZADA -->
+              <tr>
+                <td align="center"
+                  style="padding:0 0 22px;text-align:center;">
+
+                  <table role="presentation" align="center"
+                    cellpadding="0" cellspacing="0" border="0"
+                    style="margin:0 auto;border-collapse:separate;">
+                    <tr>
+                      <td align="center" bgcolor="#FFE600"
+                        style="padding:14px 20px;background-color:#FFE600;
+                        border-radius:8px;text-align:center;">
+
+                        <a href="https://bomcontrole.com.br/" target="_blank"
+                          style="text-decoration:none;">
+                          <img
+                            src="https://framerusercontent.com/images/SSE2iExLZUNLek24IKAekgsKR8.png?width=840&amp;height=104"
+                            alt="BomControle"
+                            width="160"
+                            border="0"
+                            style="display:block;width:160px;max-width:100%;
+                            height:auto;margin:0 auto;border:0;">
+                        </a>
+
+                      </td>
+                    </tr>
+                  </table>
+
+                </td>
+              </tr>
+
+              <!-- FRASE DO RODAPÉ -->
+              <tr>
+                <td align="center"
+                  style="padding:0 0 22px;text-align:center;">
+                  <p style="margin:0;
+                    font-family:'Poppins',Arial,Helvetica,sans-serif;
+                    font-size:12px;line-height:21px;font-weight:400;
+                    color:#FFFFFF;text-align:center;">
+                    O sistema ERP que conecta todas as áreas da sua empresa de ponta a ponta.
+                  </p>
+                </td>
+              </tr>
+
+              <!-- REDES SOCIAIS -->
+              <tr>
+                <td align="center"
+                  style="padding:0 0 26px;text-align:center;">
+
+                  <table role="presentation" align="center"
+                    cellpadding="0" cellspacing="0" border="0"
+                    style="margin:0 auto;border-collapse:collapse;">
+                    <tr>
+
+                      <!-- INSTAGRAM -->
+                      <td align="center" style="padding:0 5px;">
+                        <table role="presentation" cellpadding="0"
+                          cellspacing="0" border="0"
+                          style="border-collapse:separate;">
+                          <tr>
+                            <td align="center" bgcolor="#FFE600"
+                              style="background-color:#FFE600;
+                              border-radius:24px;">
+                              <a href="https://www.instagram.com/bomcontrole/"
+                                target="_blank"
+                                style="display:block;padding:9px;">
+                                <img
+                                  src="https://img.icons8.com/ios-filled/50/475569/instagram-new.png"
+                                  alt="Instagram"
+                                  width="18"
+                                  height="18"
+                                  border="0"
+                                  style="display:block;width:18px;
+                                  height:18px;border:0;">
+                              </a>
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+
+                      <!-- FACEBOOK -->
+                      <td align="center" style="padding:0 5px;">
+                        <table role="presentation" cellpadding="0"
+                          cellspacing="0" border="0"
+                          style="border-collapse:separate;">
+                          <tr>
+                            <td align="center" bgcolor="#FFE600"
+                              style="background-color:#FFE600;
+                              border-radius:24px;">
+                              <a href="https://www.facebook.com/erpbomcontrole?locale=pt_BR"
+                                target="_blank"
+                                style="display:block;padding:9px;">
+                                <img
+                                  src="https://img.icons8.com/ios-filled/50/475569/facebook-new.png"
+                                  alt="Facebook"
+                                  width="18"
+                                  height="18"
+                                  border="0"
+                                  style="display:block;width:18px;
+                                  height:18px;border:0;">
+                              </a>
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+
+                      <!-- LINKEDIN -->
+                      <td align="center" style="padding:0 5px;">
+                        <table role="presentation" cellpadding="0"
+                          cellspacing="0" border="0"
+                          style="border-collapse:separate;">
+                          <tr>
+                            <td align="center" bgcolor="#FFE600"
+                              style="background-color:#FFE600;
+                              border-radius:24px;">
+                              <a href="https://www.linkedin.com/company/bom-controle/"
+                                target="_blank"
+                                style="display:block;padding:9px;">
+                                <img
+                                  src="https://img.icons8.com/ios-filled/50/475569/linkedin.png"
+                                  alt="LinkedIn"
+                                  width="18"
+                                  height="18"
+                                  border="0"
+                                  style="display:block;width:18px;
+                                  height:18px;border:0;">
+                              </a>
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+
+                      <!-- X -->
+                      <td align="center" style="padding:0 5px;">
+                        <table role="presentation" cellpadding="0"
+                          cellspacing="0" border="0"
+                          style="border-collapse:separate;">
+                          <tr>
+                            <td align="center" bgcolor="#FFE600"
+                              style="background-color:#FFE600;
+                              border-radius:24px;">
+                              <a href="https://x.com/bom_controle"
+                                target="_blank"
+                                style="display:block;padding:9px;">
+                                <img
+                                  src="https://img.icons8.com/ios-filled/50/475569/twitterx--v1.png"
+                                  alt="X"
+                                  width="18"
+                                  height="18"
+                                  border="0"
+                                  style="display:block;width:18px;
+                                  height:18px;border:0;">
+                              </a>
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+
+                      <!-- YOUTUBE -->
+                      <td align="center" style="padding:0 5px;">
+                        <table role="presentation" cellpadding="0"
+                          cellspacing="0" border="0"
+                          style="border-collapse:separate;">
+                          <tr>
+                            <td align="center" bgcolor="#FFE600"
+                              style="background-color:#FFE600;
+                              border-radius:24px;">
+                              <a href="https://www.youtube.com/@bomcontrole2058"
+                                target="_blank"
+                                style="display:block;padding:9px;">
+                                <img
+                                  src="https://img.icons8.com/ios-filled/50/475569/youtube-play.png"
+                                  alt="YouTube"
+                                  width="18"
+                                  height="18"
+                                  border="0"
+                                  style="display:block;width:18px;
+                                  height:18px;border:0;">
+                              </a>
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+
+                    </tr>
+                  </table>
+
+                </td>
+              </tr>
+
+              <!-- CANCELAMENTO DE INSCRIÇÃO -->
+              <tr>
+                <td align="center"
+                  style="padding:0 8px;text-align:center;">
+                  <p style="margin:0;
+                    font-family:Arial,Helvetica,sans-serif;
+                    font-size:12px;line-height:21px;font-weight:400;
+                    color:#D9D9D9;text-align:center;">
+                    Caso não queira mais receber nossos informativos,
+                    <a href="*||UNSUBSCRIBE_LINK||*" target="_blank"
+                      style="color:#FFE600;text-decoration:underline;">
+                      cancele sua inscrição.
+                    </a>
+                  </p>
+                </td>
+              </tr>
+
+            </table>
+
+          </td>
+        </tr>
+
+      </table>
+
+      <!--[if mso]>
+          </td>
+        </tr>
+      </table>
+      <![endif]-->
+
+    </td>
+  </tr>
+</table>
