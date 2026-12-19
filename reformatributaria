@@ -3,7 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="x-apple-disable-message-reformatting">
+  <meta name="x-apple-disable-message-r<br><br>
+Caso não queira mais receber nossos informativos,
+<a href="*||UNSUBSCRIBE_LINK||*" target="_blank"
+   style="color:inherit;text-decoration:underline;">
+  cancele sua inscrição.
+</a>eformatting">
   <meta name="color-scheme" content="light">
   <meta name="supported-color-schemes" content="light">
   <meta name="format-detection" content="telephone=no,address=no,email=no,date=no">
@@ -225,7 +230,7 @@
           </tr>
 
           <tr>
-            <td height="26" style="height:26px;line-height:26px;font-size:0;">&nbsp;</td>
+            <td height="50" style="height:px;line-height:50px;font-size:0;">&nbsp;</td>
           </tr>
 
           <tr>
